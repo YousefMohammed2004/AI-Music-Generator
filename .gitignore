@@ -1,0 +1,8 @@
+midi_dataset/
+output/
+__pycache__/
+*.pyc
+*.keras
+*.npy
+*.mid
+.env
